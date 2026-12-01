@@ -18,9 +18,9 @@ flate2 = { version = "1.1.9", features = [
 ], default-features = false }
 xz2 = "0.1.7"
 bzip2 = "0.6.0"
-noodles-bam = "0.97"
-noodles-sam = "0.92"
-noodles-bgzf = "0.52"
+noodles-bam = "0.99"
+noodles-sam = "0.94"
+noodles-bgzf = "0.53"
 
 [profile.release]
 # Whole-program optimization for the release binary. Slower to compile, but
