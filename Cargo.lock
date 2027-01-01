@@ -227,6 +227,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "crc32fast"
+version = "1.5.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945"
+dependencies = [
+ "cfg-if",
+]
+
+[[package]]
 name = "crossbeam-channel"
 version = "0.5.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -466,9 +475,9 @@ dependencies = [
 
 [[package]]
 name = "noodles-bam"
-version = "0.99.0"
+version = "0.101.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dc8a7152ad9db858b2be790ce419643e7c8824125ba4d549960a88e1cd6144f1"
+checksum = "6b4aaabf73700acdd67484c094527891235fc3fd64dd37c66e1d2528b78d4c04"
 dependencies = [
  "bstr",
  "indexmap",
@@ -481,13 +490,13 @@ dependencies = [
 
 [[package]]
 name = "noodles-bgzf"
-version = "0.53.0"
+version = "0.55.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49afecf3d87ea6d470322baba6023f3304aaa63f399cf9cc19f27e68e6f6a4e0"
+checksum = "10805729505b2f6d378b045a47ef1bd4c2f52e343e263447a7b0e7901a60eba6"
 dependencies = [
  "bytes",
+ "crc32fast",
  "crossbeam-channel",
- "rayon",
  "zlib-rs",
 ]
 
@@ -502,9 +511,9 @@ dependencies = [
 
 [[package]]
 name = "noodles-csi"
-version = "0.63.0"
+version = "0.65.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4f6aed296e989f23824a9e1dbbc9248e522cfa650119502b35ad255ebc9820c2"
+checksum = "378e379c5de0c932fab7553a23e4bb8f639a32e0e803d6ef4df734d378bb938b"
 dependencies = [
  "bit-vec",
  "bstr",
@@ -515,9 +524,9 @@ dependencies = [
 
 [[package]]
 name = "noodles-sam"
-version = "0.94.0"
+version = "0.96.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "029184ec3aad923832cb2bd64a07046736cdcac41bd09a64d5b48bb3aa02e46a"
+checksum = "65244d074dc138b62f7bf3e89d27b9df21ba90a723c131d4b883384bf0835bfd"
 dependencies = [
  "bitflags",
  "bstr",
